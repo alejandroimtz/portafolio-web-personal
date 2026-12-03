@@ -1,0 +1,21 @@
+# Secretos (Contraseñas, claves de API, etc.)
+.env*
+!.env.example
+
+# Dependencias de Node.js
+node_modules/
+
+# Archivos de python
+__pycache__/
+*.pyc
+.venv
+
+# Vite
+dist/
+
+# Imagenes subidas por el admin
+uploads/
+
+# Archivos basura de sistema
+Thumbs.db
+.DS_Store
